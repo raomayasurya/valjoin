@@ -1,4 +1,4 @@
-library(devtools) #load devtools from usethis
+
 
 use_git_config(
   user.name = "Maya",
