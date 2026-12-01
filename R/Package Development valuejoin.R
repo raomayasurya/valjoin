@@ -9,4 +9,4 @@ use_git() #configure a git repository for the project
 use_r("valuejoin")
 use_r("zvaluejoin")
 
-load_all()
+
