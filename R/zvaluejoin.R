@@ -1,6 +1,16 @@
-#joins column values from DF2 to DF1, based on values of another column in DF1
-#additionally, z-scores DF2 values
 
+# Insert roxygen skeleton -------------------------------------------------
+#' Join a set of z-scored values based on an existing column in DF
+#'
+#' @param DF original DF where values need to be added
+#' @param DF2 second DF (or database) to pull values from
+#' @param id_col column in DF determining pattern of values inserted into DF
+#' @param val_col column in DF2 containing values of interest
+#' @param new_col new column in DF containing joined values from DF2
+#'
+#'
+#' @return A new column in a data frame.
+#' @export
 zvalue_join <- function(DF, DF2, id_col = "IDs", val_col = "Value",
                         new_col = "zValue") {
   #create empty new_col in DF
@@ -20,3 +30,4 @@ zvalue_join <- function(DF, DF2, id_col = "IDs", val_col = "Value",
   #return the DF
   DF
 }
+

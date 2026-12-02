@@ -1,11 +1,15 @@
 Package: valjoin
-Title: What the Package Does (One Line, Title Case)
+Title: Join Values From One Data Frame To Another
 Version: 0.0.0.9000
 Authors@R: 
     person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+Description: A set of two functions to join values from a column in DF A to DF B. 
+  The values to select and the order/repeats of each value are determined by a selected column in DF B. 
+  Joined values can also be standardized (if numeric).
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
